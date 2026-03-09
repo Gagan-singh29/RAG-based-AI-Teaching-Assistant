@@ -131,6 +131,21 @@ __pypackages__/
 celerybeat-schedule
 celerybeat.pid
 
+# Project data (do not upload)
+data/mp3/
+data/jsons/
+
+# embeddings
+embeddings/
+*.joblib
+
+# generated files
+prompt.txt
+response.txt
+
+# system files
+.DS_Store
+
 # SageMath parsed files
 *.sage.py
 
