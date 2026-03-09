@@ -1,0 +1,7 @@
+openai-whisper
+numpy
+pandas
+scikit-learn
+requests
+joblib
+streamlit
